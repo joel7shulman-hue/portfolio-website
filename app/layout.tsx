@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Joel Shulman | Senior Engineering Technical Lead",
+  title: "Joel Shulman | AVP, Senior Engineering Technical Lead",
   description:
     "Portfolio of Joel Shulman — Over 40 years in IT, specializing in Identity and Access Management (IAM) and Cybersecurity for Fortune 500 enterprises.",
 };

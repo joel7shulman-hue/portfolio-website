@@ -27,7 +27,7 @@ const featuredProjects = [
 
 const experiences = [
   {
-    role: "Senior Engineering Technical Lead",
+    role: "AVP, Senior Engineering Technical Lead",
     company: "Zurich Insurance",
     location: "New Caney, Texas, United States",
     dates: "September 2014 – Present",
@@ -190,7 +190,7 @@ export default function Home() {
                 Joel Shulman
               </h1>
               <p className="mt-4 text-xl font-medium text-[#fef08a] sm:text-2xl">
-                Senior Engineering Technical Lead at Zurich Insurance
+                AVP, Senior Engineering Technical Lead at Zurich Insurance
               </p>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[#fde68a] sm:text-lg">
                 Over 40 years in IT, focusing since 2000 on Identity and Access
