@@ -1,6 +1,6 @@
 const featuredProjects = [
   {
-    company: "Zurich North America",
+    company: "Zurich Insurance Group",
     title: "Enterprise IAM Replacement & Integration",
     summary:
       "Managed Identity and Access Management efforts for Zurich/Farmers North American systems, overseeing resources for a replacement IAM solution, vendor management, full testing strategy, and business-IT alignment.",
@@ -28,7 +28,7 @@ const featuredProjects = [
 const experiences = [
   {
     role: "Senior Engineering Technical Lead",
-    company: "Zurich North America",
+    company: "Zurich Insurance Group",
     location: "New Caney, Texas, United States",
     dates: "September 2014 – Present",
     bullets: [
@@ -190,7 +190,7 @@ export default function Home() {
                 Joel Shulman
               </h1>
               <p className="mt-4 text-xl font-medium text-[#d1d5db] sm:text-2xl">
-                Senior Engineering Technical Lead at Zurich North America
+                Senior Engineering Technical Lead at Zurich Insurance Group
               </p>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[#9ca3af] sm:text-lg">
                 Over 40 years in IT, focusing since 2000 on Identity and Access
