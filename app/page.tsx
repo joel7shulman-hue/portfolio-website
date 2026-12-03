@@ -186,7 +186,7 @@ export default function Home() {
               <p className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-[#d4a853]">
                 New Caney, Texas, United States
               </p>
-              <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#fde047] sm:text-5xl lg:text-6xl">
+              <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#f9fafb] sm:text-5xl lg:text-6xl">
                 Joel Shulman
               </h1>
               <p className="mt-4 text-xl font-medium text-[#fef08a] sm:text-2xl">
@@ -243,7 +243,7 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Background
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
                 About Me
               </h2>
             </div>
@@ -321,7 +321,7 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Selected Highlights
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
                 Featured Work
               </h2>
             </div>
@@ -335,7 +335,7 @@ export default function Home() {
                   <p className="font-mono text-xs uppercase tracking-wider text-[#d4a853]">
                     {project.company}
                   </p>
-                  <h3 className="mt-2 text-xl font-semibold text-[#fde047]">
+                  <h3 className="mt-2 text-xl font-semibold text-[#f9fafb]">
                     {project.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#fde68a]">
@@ -354,7 +354,7 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Career History
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
                 Work Experience
               </h2>
             </div>
@@ -367,7 +367,7 @@ export default function Home() {
                 >
                   <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start">
                     <div>
-                      <h3 className="text-xl font-semibold text-[#fde047]">
+                      <h3 className="text-xl font-semibold text-[#f9fafb]">
                         {job.role}
                       </h3>
                       <p className="mt-1 text-sm font-medium text-[#d4a853]">
@@ -412,14 +412,14 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Capabilities &amp; Credentials
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
                 Skills &amp; Active Certifications
               </h2>
             </div>
 
             <div className="grid gap-6 lg:grid-cols-2">
               <div className="rounded-xl border border-[#223d66] bg-[#13294b] p-7">
-                <h3 className="text-lg font-semibold text-[#fde047]">
+                <h3 className="text-lg font-semibold text-[#f9fafb]">
                   Core Skills &amp; Specialties
                 </h3>
                 <div className="mt-5 flex flex-wrap gap-2.5">
@@ -435,7 +435,7 @@ export default function Home() {
               </div>
 
               <div className="rounded-xl border border-[#223d66] bg-[#13294b] p-7">
-                <h3 className="text-lg font-semibold text-[#fde047]">
+                <h3 className="text-lg font-semibold text-[#f9fafb]">
                   Active Certifications
                 </h3>
                 <ul className="mt-5 space-y-3 text-sm text-[#fef08a]">
@@ -457,7 +457,7 @@ export default function Home() {
             <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
               Contact
             </p>
-            <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
+            <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
               Get in Touch
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-base text-[#fde68a]">
