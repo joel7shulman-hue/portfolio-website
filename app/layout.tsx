@@ -28,7 +28,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#0b192e] text-[#f3f4f6] font-sans selection:bg-[#d4a853]/30 selection:text-[#f8e7c0]">
+      <body className="min-h-full flex flex-col bg-[#0b192e] text-[#fde047] font-sans selection:bg-[#fde047]/30 selection:text-[#fef9c3]">
         {children}
       </body>
     </html>

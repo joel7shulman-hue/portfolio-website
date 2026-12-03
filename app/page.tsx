@@ -153,11 +153,11 @@ export default function Home() {
         >
           <a
             href="#top"
-            className="text-base font-semibold tracking-wide text-[#f3f4f6] transition-colors hover:text-[#d4a853]"
+            className="text-base font-semibold tracking-wide text-[#fde047] transition-colors hover:text-[#d4a853]"
           >
             Joel Shulman
           </a>
-          <ul className="hidden items-center gap-7 text-sm text-[#9ca3af] md:flex">
+          <ul className="hidden items-center gap-7 text-sm text-[#fde68a] md:flex">
             {[
               ["About", "#about"],
               ["Projects", "#projects"],
@@ -168,7 +168,7 @@ export default function Home() {
               <li key={href}>
                 <a
                   href={href}
-                  className="relative py-1 transition-colors hover:text-[#f3f4f6] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#d4a853] after:transition-all after:duration-200 hover:after:w-full"
+                  className="relative py-1 transition-colors hover:text-[#fde047] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#d4a853] after:transition-all after:duration-200 hover:after:w-full"
                 >
                   {label}
                 </a>
@@ -186,13 +186,13 @@ export default function Home() {
               <p className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-[#d4a853]">
                 New Caney, Texas, United States
               </p>
-              <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#f9fafb] sm:text-5xl lg:text-6xl">
+              <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#fde047] sm:text-5xl lg:text-6xl">
                 Joel Shulman
               </h1>
-              <p className="mt-4 text-xl font-medium text-[#d1d5db] sm:text-2xl">
+              <p className="mt-4 text-xl font-medium text-[#fef08a] sm:text-2xl">
                 Senior Engineering Technical Lead at Zurich Insurance Group
               </p>
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#9ca3af] sm:text-lg">
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#fde68a] sm:text-lg">
                 Over 40 years in IT, focusing since 2000 on Identity and Access
                 Management (IAM) and Cybersecurity for medium to large Fortune 500
                 companies.
@@ -209,7 +209,7 @@ export default function Home() {
                   href="https://www.linkedin.com/in/joels2"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-5 py-3 text-sm font-medium text-[#f3f4f6] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
+                  className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-5 py-3 text-sm font-medium text-[#fde047] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
                 >
                   LinkedIn
                 </a>
@@ -217,7 +217,7 @@ export default function Home() {
                   href="https://github.com/joel7shulman-hue"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-5 py-3 text-sm font-medium text-[#f3f4f6] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
+                  className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-5 py-3 text-sm font-medium text-[#fde047] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
                 >
                   GitHub
                 </a>
@@ -243,21 +243,21 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Background
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
                 About Me
               </h2>
             </div>
 
             <div className="grid gap-8 lg:grid-cols-[1.3fr_0.7fr]">
               <div className="rounded-xl border border-[#223d66] bg-[#13294b] p-7 sm:p-8">
-                <p className="text-base leading-relaxed text-[#d1d5db]">
+                <p className="text-base leading-relaxed text-[#fef08a]">
                   Over 40 years in IT with a current emphasis on Enterprise
                   transformation, Identity Services, and Security Architecture
                   solutions that strive to meet client requirements and balance
                   the increasing need to protect company assets by implementing
                   secure business solutions.
                 </p>
-                <p className="mt-4 text-base leading-relaxed text-[#9ca3af]">
+                <p className="mt-4 text-base leading-relaxed text-[#fde68a]">
                   Recent emphasis, since 2000, has focused exclusively in the
                   areas of Identity and Access Management and Cybersecurity for
                   medium to large Fortune 500 companies.
@@ -267,7 +267,7 @@ export default function Home() {
                   <h3 className="text-sm font-semibold uppercase tracking-wider text-[#d4a853]">
                     Special Product Training (Certificates of Completion)
                   </h3>
-                  <ul className="mt-3 space-y-2 text-sm text-[#d1d5db]">
+                  <ul className="mt-3 space-y-2 text-sm text-[#fef08a]">
                     {productTraining.map((item) => (
                       <li key={item} className="flex gap-2.5">
                         <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#d4a853]" />
@@ -289,10 +289,10 @@ export default function Home() {
                         key={edu.school}
                         className="border-l-2 border-[#2d4a77] pl-4"
                       >
-                        <p className="font-medium text-[#f3f4f6]">
+                        <p className="font-medium text-[#fde047]">
                           {edu.school}
                         </p>
-                        <p className="mt-1 text-sm text-[#9ca3af]">
+                        <p className="mt-1 text-sm text-[#fde68a]">
                           {edu.degree}
                         </p>
                       </div>
@@ -304,7 +304,7 @@ export default function Home() {
                   <h3 className="text-sm font-semibold uppercase tracking-wider text-[#d4a853]">
                     Languages
                   </h3>
-                  <p className="mt-3 text-base text-[#f3f4f6]">English</p>
+                  <p className="mt-3 text-base text-[#fde047]">English</p>
                 </div>
               </div>
             </div>
@@ -321,7 +321,7 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Selected Highlights
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
                 Featured Work
               </h2>
             </div>
@@ -335,10 +335,10 @@ export default function Home() {
                   <p className="font-mono text-xs uppercase tracking-wider text-[#d4a853]">
                     {project.company}
                   </p>
-                  <h3 className="mt-2 text-xl font-semibold text-[#f9fafb]">
+                  <h3 className="mt-2 text-xl font-semibold text-[#fde047]">
                     {project.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#9ca3af]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#fde68a]">
                     {project.summary}
                   </p>
                 </article>
@@ -354,7 +354,7 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Career History
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
                 Work Experience
               </h2>
             </div>
@@ -367,28 +367,28 @@ export default function Home() {
                 >
                   <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start">
                     <div>
-                      <h3 className="text-xl font-semibold text-[#f9fafb]">
+                      <h3 className="text-xl font-semibold text-[#fde047]">
                         {job.role}
                       </h3>
                       <p className="mt-1 text-sm font-medium text-[#d4a853]">
                         {job.company}{" "}
-                        <span className="text-[#9ca3af]">
+                        <span className="text-[#fde68a]">
                           &middot; {job.location}
                         </span>
                       </p>
                     </div>
-                    <span className="shrink-0 font-mono text-xs text-[#9ca3af] sm:pt-1">
+                    <span className="shrink-0 font-mono text-xs text-[#fde68a] sm:pt-1">
                       {job.dates}
                     </span>
                   </div>
 
                   {job.subRoles && (
-                    <p className="mt-3 text-xs italic text-[#9ca3af]">
+                    <p className="mt-3 text-xs italic text-[#fde68a]">
                       {job.subRoles}
                     </p>
                   )}
 
-                  <ul className="mt-4 space-y-2 text-sm leading-relaxed text-[#d1d5db]">
+                  <ul className="mt-4 space-y-2 text-sm leading-relaxed text-[#fef08a]">
                     {job.bullets.map((bullet) => (
                       <li key={bullet} className="flex gap-2.5">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#d4a853]" />
@@ -412,14 +412,14 @@ export default function Home() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
                 Capabilities &amp; Credentials
               </p>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
+              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
                 Skills &amp; Active Certifications
               </h2>
             </div>
 
             <div className="grid gap-6 lg:grid-cols-2">
               <div className="rounded-xl border border-[#223d66] bg-[#13294b] p-7">
-                <h3 className="text-lg font-semibold text-[#f9fafb]">
+                <h3 className="text-lg font-semibold text-[#fde047]">
                   Core Skills &amp; Specialties
                 </h3>
                 <div className="mt-5 flex flex-wrap gap-2.5">
@@ -435,10 +435,10 @@ export default function Home() {
               </div>
 
               <div className="rounded-xl border border-[#223d66] bg-[#13294b] p-7">
-                <h3 className="text-lg font-semibold text-[#f9fafb]">
+                <h3 className="text-lg font-semibold text-[#fde047]">
                   Active Certifications
                 </h3>
-                <ul className="mt-5 space-y-3 text-sm text-[#d1d5db]">
+                <ul className="mt-5 space-y-3 text-sm text-[#fef08a]">
                   {activeCertifications.map((cert) => (
                     <li key={cert} className="flex gap-2.5">
                       <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#d4a853]" />
@@ -457,10 +457,10 @@ export default function Home() {
             <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#d4a853]">
               Contact
             </p>
-            <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#f9fafb]">
+            <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[#fde047]">
               Get in Touch
             </h2>
-            <p className="mx-auto mt-4 max-w-lg text-base text-[#9ca3af]">
+            <p className="mx-auto mt-4 max-w-lg text-base text-[#fde68a]">
               You can reach me directly by email or connect with me on LinkedIn
               and GitHub.
             </p>
@@ -476,7 +476,7 @@ export default function Home() {
                 href="https://www.linkedin.com/in/joels2"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-6 py-3 text-sm font-medium text-[#f3f4f6] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
+                className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-6 py-3 text-sm font-medium text-[#fde047] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
               >
                 LinkedIn (joels2)
               </a>
@@ -484,7 +484,7 @@ export default function Home() {
                 href="https://github.com/joel7shulman-hue"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-6 py-3 text-sm font-medium text-[#f3f4f6] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
+                className="inline-flex items-center justify-center rounded-lg border border-[#2d4a77] bg-[#13294b] px-6 py-3 text-sm font-medium text-[#fde047] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#d4a853] hover:text-[#d4a853] active:translate-y-px"
               >
                 GitHub (joel7shulman-hue)
               </a>
@@ -494,7 +494,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-[#223d66] py-8">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 text-xs text-[#9ca3af] sm:flex-row sm:px-10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 text-xs text-[#fde68a] sm:flex-row sm:px-10">
           <p>&copy; 2026 Joel Shulman</p>
           <p>New Caney, Texas, United States</p>
         </div>
